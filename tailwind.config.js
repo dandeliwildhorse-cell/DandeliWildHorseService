@@ -1,0 +1,92 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        forest: {
+          50: '#f0f7f0',
+          100: '#dcebe0',
+          200: '#bbd7c4',
+          300: '#8fbb9f',
+          400: '#5e9874',
+          500: '#3d7c56',
+          600: '#2c6243',
+          700: '#234f37',
+          800: '#1d3f2c',
+          900: '#163022',
+          950: '#0a1c13',
+        },
+        earth: {
+          50: '#faf6f0',
+          100: '#f3e9d8',
+          200: '#e6d2b5',
+          300: '#d5b388',
+          400: '#c49058',
+          500: '#b6763f',
+          600: '#a05e34',
+          700: '#83482c',
+          800: '#6b3c2a',
+          900: '#583224',
+          950: '#311a13',
+        },
+        sunset: {
+          50: '#fff7ed',
+          100: '#ffedd5',
+          200: '#fed7aa',
+          300: '#fdba74',
+          400: '#fb923c',
+          500: '#f97316',
+          600: '#ea580c',
+          700: '#c2410c',
+          800: '#9a3412',
+          900: '#7c2d12',
+          950: '#431407',
+        },
+        river: {
+          50: '#f0f9fa',
+          100: '#d8eef0',
+          200: '#b3dde1',
+          300: '#7cc5cc',
+          400: '#42a7b1',
+          500: '#2d8a94',
+          600: '#246f78',
+          700: '#225a61',
+          800: '#214a50',
+          900: '#1e3e43',
+          950: '#0e2428',
+        },
+      },
+      fontFamily: {
+        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        display: ['Clash Display', 'Plus Jakarta Sans', 'sans-serif'],
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.6s ease-out',
+        'fade-up': 'fadeUp 0.7s ease-out',
+        'slide-in': 'slideIn 0.5s ease-out',
+        'float': 'float 3s ease-in-out infinite',
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        fadeUp: {
+          '0%': { opacity: '0', transform: 'translateY(30px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        slideIn: {
+          '0%': { opacity: '0', transform: 'translateX(-20px)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
